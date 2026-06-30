@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CRUDS using HTML CSS and js , using local storage object to save the data."
+    />
+    <title>CRUDS | Ali Bahri</title>
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/normalize.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <header><h1>CRUDS Application</h1></header>
+    <div class="content">
+      <div>
+        <label for="product-name">name:</label>
+        <input
+          type="text"
+          id="product-name"
+          maxlength="10"
+          placeholder="Enter a product name"
+        />
+      </div>
+      <div>
+        <label for="product-category">category:</label>
+        <input
+          type="text"
+          id="product-category"
+          maxlength="10"
+          placeholder="Enter a product category"
+        />
+      </div>
+      <div>
+        <label for="product-price">price:</label>
+        <input
+          type="number"
+          id="product-price"
+          maxlength="10"
+          placeholder="Enter a product price"
+        />
+      </div>
+      <div>
+        <label for="product-discount">Discount:</label>
+        <input
+          type="number"
+          id="product-discount"
+          maxlength="10"
+          placeholder="Enter a product discount"
+        />
+      </div>
+      <div>
+        <label for="product-taxes">taxes:</label>
+        <input
+          type="number"
+          id="product-taxes"
+          maxlength="10"
+          placeholder="Enter a product taxes"
+        />
+      </div>
+      <div class="buttons">
+        <button id="create">create</button>
+        <button id="delete-all">delete all</button>
+
+        <input
+          type="text"
+          id="search"
+          name="search"
+          maxlength="10"
+          placeholder="search by name"
+        />
+      </div>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>name</th>
+          <th>category</th>
+          <th>price</th>
+          <th>discount</th>
+          <th>taxes</th>
+          <th>update</th>
+          <th>delete</th>
+        </tr>
+      </thead>
+      <tbody>
+    
+      </tbody>
+    </table>
+    <footer>
+      <p>© 2026 Ali Bahri. All Rights Reserved.</p>
+
+      <a href="https://github.com/Alibahrii" target="_blank">
+        <i class="fa-brands fa-github"></i> GitHub
+      </a>
+
+      <a href="https://www.instagram.com/aliibahri_" target="_blank">
+        <i class="fa-brands fa-instagram"></i> Instagram
+      </a>
+    </footer>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
